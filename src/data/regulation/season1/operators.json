@@ -208,7 +208,7 @@
       "attributeType": "Can stack",
       "attribute": "&lt;In battle&gt; On skill activation, <span class='blue'>+3</span>/<span class='green'>+6</span> stacks to own active Alliances (Can stack up to <span class='blue'>6</span>/<span class='green'>12</span> stacks per round)",
       "tier": 2,
-      "alliances": ["Swift", "Marvel"]
+      "alliances": ["Agile", "Marvel"]
     },
     {
       "name": "Cuora",
@@ -229,7 +229,7 @@
       "attributeType": "Prep",
       "attribute": "&lt;When obtained&gt; Obtain <span class='blue'>1</span>/<span class='green'>2</span> 'Precision Scope'",
       "tier": 2,
-      "alliances": ["Precision", "Swift"]
+      "alliances": ["Precision", "Agile"]
     },
     {
       "name": "Tin Man",
