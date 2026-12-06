@@ -31,7 +31,7 @@
     {
       "bondId": "sargonship",
       "name": "Sargon",
-      "desc": "When any [Sargon] Operator activates a skill, all [Sargon] Operators temporarily gain <span class='blue'>+12</span> ASPD (up to <span class='blue'>+300</span>) for <span class='blue'>(5 + 0.22 x stacks)</span> seconds.\n&ltWith <span class='green'>6</span> different [Yan] Operators on field&gt When any [Sargon] Operator activates a skill, they create a quicksand area within their attack range. Enemies inside quicksand have their movement speed reduced by <span class='blue'>(20 + 0.025 x stacks)%</span>, take <span class='blue'>(5000 + 25 x stacks)</span> Arts damage per second and are Bound for 1 second. While a [Sargon] Operator's skill is active, the quicksand's slowing effect is doubled, and deals <span class='blue'>(800 + 4 x stacks)</span> Arts damage per second.",
+      "desc": "When any [Sargon] Operator activates a skill, all [Sargon] Operators temporarily gain <span class='blue'>+12</span> ASPD (up to <span class='blue'>+300</span>) for <span class='blue'>(5 + 0.22 x stacks)</span> seconds.\n&ltWith <span class='green'>6</span> different [Sargon] Operators on field&gt When any [Sargon] Operator activates a skill, they create a quicksand area within their attack range. Enemies inside quicksand have their movement speed reduced by <span class='blue'>(20 + 0.025 x stacks)%</span>, take <span class='blue'>(5000 + 25 x stacks)</span> Arts damage per second and are Bound for 1 second. While a [Sargon] Operator's skill is active, the quicksand's slowing effect is doubled, and deals <span class='blue'>(800 + 4 x stacks)</span> Arts damage per second.",
       "activeCount": 3,
       "core": true
     },

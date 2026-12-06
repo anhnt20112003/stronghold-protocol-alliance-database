@@ -28,6 +28,10 @@ const HeaderDesktop = (props: HeaderProps) => {
       value: "3",
       title: "Regulation - 1st Season",
     },
+    {
+      value: "3.1",
+      title: "Regulation - 1st Season (patched)",
+    },
   ];
 
   return (

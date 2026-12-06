@@ -12,9 +12,9 @@ import Home from "./features/Home";
 function App() {
   const [searchParams, setSearchParams] = useSearchParams();
 
-  const seasons = ["1", "2.1", "3"];
+  const seasons = ["1", "2.1", "3", "3.1"];
   const season = searchParams.get("season");
-  const currentSeason = seasons.includes(season ?? "0") ? season! : "3";
+  const currentSeason = seasons.includes(season ?? "0") ? season! : "3.1";
 
   const tabs = ["Home", "Attributes", "Alliances", "Strategies", "Items"];
   const page = searchParams.get("tab");

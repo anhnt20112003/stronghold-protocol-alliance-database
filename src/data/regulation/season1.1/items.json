@@ -1,0 +1,494 @@
+{
+  "shopitems": [
+    {
+      "iconLink": "trap_1041_acarm041",
+      "itemName": "Victorian Hammer",
+      "effectDesc": "ATK <span class='blue'>+15%</span>/<span class='green'>+25%</span>",
+      "cost": 1,
+      "tier": 1
+    },
+    {
+      "iconLink": "trap_1047_acarm047",
+      "itemName": "Durable Shield",
+      "effectDesc": "DEF <span class='blue'>+20%</span>/<span class='green'>+35%</span>",
+      "cost": 1,
+      "tier": 1
+    },
+    {
+      "iconLink": "trap_1066_acarm066",
+      "itemName": "Alliance Coin",
+      "effectDesc": "Destroyed when equipped and grants <span class='blue'>1</span>/<span class='green'>2</span> Funds",
+      "cost": 1,
+      "tier": 1
+    },
+    {
+      "iconLink": "trap_1124_acarm124",
+      "itemName": "Identification Device",
+      "effectDesc": "Destroyed when equipped; <span class='blue'>+3</span>/<span class='green'>+6</span> stacks to equipped Operator's Alliance(s) (Alliance(s) does not need to be active)",
+      "cost": 1,
+      "tier": 1
+    },
+    {
+      "iconLink": "trap_1125_acarm125",
+      "itemName": "Originium Solvent",
+      "effectDesc": "Equipped Operator takes 60 True damage per second, <span class='blue'>+40%</span>/<span class='green'>+60%</span> ATK",
+      "cost": 1,
+      "tier": 1
+    },
+    {
+      "iconLink": "trap_1126_acarm126",
+      "itemName": "Seven-Colored Blood Circulation Drink",
+      "effectDesc": "Equipped Operator cannot be healed, recover <span class='blue'>75</span>/<span class='green'>150</span> HP/s",
+      "cost": 1,
+      "tier": 1
+    },
+    {
+      "iconLink": "trap_1127_acarm127",
+      "itemName": "Snowpriest Garment",
+      "effectDesc": "Max HP <span class='blue'>+15%</span>/<span class='green'>+25%</span>, Equipped Operator becomes less likely to be targeted and has <span class='text-red-500'>-1</span> Block",
+      "cost": 1,
+      "tier": 1
+    },
+    {
+      "iconLink": "trap_1056_acarm056",
+      "itemName": "Tough Launcher",
+      "effectDesc": "<span class='blue'>-30%</span>/<span class='green'>-50%</span> Redeployment Time, -30% HP",
+      "cost": 1,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1115_acarm115",
+      "itemName": "Emergency Dispatch Ticket",
+      "effectDesc": "Destroyed when equipped; gain <span class='blue'>1</span>/<span class='green'>2</span> Operator(s) currently in the Dispatch Center (corresponding Operator in Dispatch Center will disappear)",
+      "cost": 2,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1045_acarm045",
+      "itemName": "Frightening Victorian Hammer",
+      "effectDesc": "<span class='blue'>+20%</span>/<span class='green'>+35%</span> ATK; If equipped by a Ground Operator, their attacks have 10% chance of inflicting Frighten for 2 seconds",
+      "cost": 2,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1050_acarm050",
+      "itemName": "Sargonian Teaspresso",
+      "effectDesc": "SP recovery rate <span class='blue'>+0.15/second</span>/<span class='green'>+0.25/second</span>",
+      "cost": 2,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1113_acarm113",
+      "itemName": "Budget-savvy Doll",
+      "effectDesc": "Destroyed when equipped; gains (an) extra <span class='blue'>1</span>/<span class='green'>2</span> Fund(s) at the start of each subsequent round.",
+      "cost": 3,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1114_acarm114",
+      "itemName": "Simple Communicator",
+      "effectDesc": "Destroyed when equipped; gain <span class='blue'>1</span>/<span class='green'>2</span> random Operator(s) from the same Alliance as the equipped Operator",
+      "cost": 2,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1116_acarm116",
+      "itemName": "Money-grubbing Doll",
+      "effectDesc": "Destroyed when equipped; grants <span class='blue'>2</span>/<span class='green'>4</span> additional Fund(s) next round.",
+      "cost": 1,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1128_acarm128",
+      "itemName": "Stronghold Recommendation Letter",
+      "effectDesc": "When resting phase over, the equipped Operator gains <span class='blue'>+1</span>/<span class='green'>+2</span> stacks to all activated Alliances belonging to self",
+      "cost": 2,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1136_acarm136",
+      "itemName": "Polymerized First-aid Box",
+      "effectDesc": "When an allied operator within range HP is below 50%, immediately heal them for <span class='blue'>35%</span>/<span class='green'>50%</span> of their max HP",
+      "cost": 2,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1132_acarm132",
+      "itemName": "Agile Turbine Gloves",
+      "effectDesc": "After deployment, gain <span class='blue'>+2</span>/<span class='green'>+3</span> ASPD every second (up to 20 stacks) until receiving damage for the first time.",
+      "cost": 2,
+      "tier": 2
+    },
+    {
+      "iconLink": "trap_1121_acarm121",
+      "itemName": "Siracusan Formalwear",
+      "effectDesc": "ASPD <span class='blue'>+15</span>/<span class='green'>+25</span>, allied Operators to the left and right of the equipped Operator's deployment direction gain <span class='blue'>+10</span>/<span class='green'>+15</span>",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1063_acarm063",
+      "itemName": "Precision Scope",
+      "effectDesc": "Attacks on targets 3 or more tiles away deal <span class='blue'>30%</span>/<span class='green'>50%</span> more damage",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1040_acarm040",
+      "itemName": "Yanese Dagger",
+      "effectDesc": "Gains <span class='blue'>+5%</span>/<span class='green'>+8%</span> ATK on skill activation (stacks up to 10 times)",
+      "cost": 1,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1051_acarm051",
+      "itemName": "Quick Combat Rations",
+      "effectDesc": "On Deployment, <span class='blue'>+3</span>/<span class='green'>+6</span> SP; for every Operator in the same Alliance, <span class='blue'>+3</span>/<span class='green'>+6</span> more SP",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1049_acarm049",
+      "itemName": "Goliath Helmet",
+      "effectDesc": "HP <span class='blue'>+25%</span>/<span class='green'>+45%</span>, if there is no Operator in the tile ahead on deployment, <span class='blue'>+15%</span>/<span class='green'>+25%</span> more HP",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1046_acarm046",
+      "itemName": "Ægirian Blade",
+      "effectDesc": "ATK <span class='blue'>+40%</span>/<span class='green'>+60%</span>, ASPD <span class='text-red-500'>-10</span>",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1048_acarm048",
+      "itemName": "Pocket Arts Circle",
+      "effectDesc": "RES <span class='blue'>+20</span>/<span class='green'>+30</span>, attacks Silence the target for 5 seconds",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1043_acarm043",
+      "itemName": "Durable Victorian Hammer",
+      "effectDesc": "ATK <span class='blue'>+25%</span>/<span class='green'>+45%</span>, Upon taking lethal damage for the first time only, HP will not go below 1, lasting for 8 seconds",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1044_acarm044",
+      "itemName": "Speedy Victorian Hammer",
+      "effectDesc": "ATK <span class='blue'>+25%</span>/<span class='green'>+45%</span>, ASPD +30",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1064_acarm064",
+      "itemName": "Raid Grenade",
+      "effectDesc": "For <span class='blue'>10</span>/<span class='green'>15</span> seconds after every deployment, attacks inflict 2 seconds of Stun",
+      "cost": 1,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1157_acarm157",
+      "itemName": "Burdenbeast Savings",
+      "effectDesc": "Destroyed when equipped and grants <span class='blue'>1~6</span>/<span class='green'>2~12</span> Funds",
+      "cost": 3,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1138_acarm138",
+      "itemName": "Ursus Respirator",
+      "effectDesc": "Block +1 and ATK <span class='blue'>+20%</span>/<span class='green'>+30%</span>, repeats for every deployment (up to <span class='blue'>2</span>/<span class='green'>3</span> stacks)",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1131_acarm131",
+      "itemName": "Multifunctional Supplement",
+      "effectDesc": "Every time wearer deals damage, <span class='blue'>+1</span>/<span class='green'>+2</span> temporary stacks to own active Alliance(s) (up to <span class='blue'>12</span>/<span class='green'>24</span> max per battle)",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1133_acarm133",
+      "itemName": "Iberia Boning Knife",
+      "effectDesc": "Every time wearer deals damage, deals <span class='blue'>1</span>/<span class='green'>2</span> instance(s) of damage equal to 25% of self as Arts damage",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1129_acarm129",
+      "itemName": "Periodic Bankbook",
+      "effectDesc": "Destroyed upon equipped, Obtain 0 funds (increases by 1 each round)",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1146_acarm146",
+      "itemName": "Shield of the Unwavering",
+      "effectDesc": "Immune to all negative statuses. If \"Forcefield of the Unwavering\" is present, combine together to make \"Unwavering Shelter System\"",
+      "cost": 2,
+      "tier": 3
+    },
+    {
+      "iconLink": "trap_1075_acarm075",
+      "itemName": "Dispatch Module",
+      "effectDesc": "Destroyed when equipped and immediately refreshes Dispatch Center once, offering three Operators from the same Alliance as the equipping Operator. Pick one for free! (Operator' Tier cannot exceed the current Dispatch Center level)",
+      "cost": 4,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1054_acarm054",
+      "itemName": "Buzzer",
+      "effectDesc": "More likely to be attacked, <span class='blue'>+40%</span>/<span class='green'>+60%</span> HP",
+      "cost": 1,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1055_acarm055",
+      "itemName": "Disguise Outfit",
+      "effectDesc": "On taking damage for the first time, gain Invisibility for <span class='blue'>15</span>/<span class='green'>25</span> seconds",
+      "cost": 1,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1119_acarm119",
+      "itemName": "Kazimierz Knightclub Pennant",
+      "effectDesc": "Damage dealt for 15 seconds after deployment is increased to <span class='blue'>135%</span>/<span class='green'>160%</span>, effect gradually decays",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1042_acarm042",
+      "itemName": "Burning Victorian Hammer",
+      "effectDesc": "ATK <span class='blue'>+30%</span>/<span class='green'>+50%</span>, When dealing Arts damage, deals an additional 10% as Burn Impairment",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1061_acarm061",
+      "itemName": "Protection Drone",
+      "effectDesc": "Heals have <span class='blue'>10%</span>/<span class='green'>15%</span> chance to grant 1 stack of Shield to the target (Max 1 stack)",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1068_acarm068",
+      "itemName": "M3 Cocoon Shell",
+      "effectDesc": "When defeated in battle, immediately revive (<span class='blue'>once</span>/<span class='green'>twice</span> per battle)",
+      "cost": 3,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1134_acarm134",
+      "itemName": "Leithanien's Drum",
+      "effectDesc": "Every time a unit is defeated, <span class='blue'>+2</span>/<span class='green'>+4</span> SP",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1062_acarm062",
+      "itemName": "Kjeragi Nevermeltice",
+      "effectDesc": "Attacks have <span class='blue'>12%</span>/<span class='green'>20%</span> chance of inflicting Cold on the target for 1.5s",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1137_acarm137",
+      "itemName": "Reliable Handwatch",
+      "effectDesc": "Equipped Operator skill SP cost <span class='blue'>-20%</span>/<span class='green'>-40%</span>, but ASPD -25 while skill is active",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1130_acarm130",
+      "itemName": "One-use Promotion Voucher",
+      "effectDesc": "Destroyed when equipped, Can pick <span class='blue'>1</span>/<span class='green'>2</span> out of 3 equipments provided by the Dispatch Center for free (Cannot exceed current Dispatch Center level)",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1144_acarm144",
+      "itemName": "The Exiled's Baton",
+      "effectDesc": "Deals 30% more damage to enemies affected by Negative Statuses. If \"The Exiled's Gas\" is present, combine together to make \"The Exiled's Anti-Riot Gear\"",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1150_acarm150",
+      "itemName": "One-armed Kinetic Crossbow",
+      "effectDesc": "Equipped Operator has 30% chance to increase damage dealt to 130% for each instance. If \"Kinetic Accelerator\" is present, combine together to make \"Kinetic Bombarding Crossbow\"",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1152_acarm152",
+      "itemName": "Absorber's Beak",
+      "effectDesc": "Every instance of damage restores HP equal to 5% of damage dealt. If \"Absorber's Heart\" is present, combine together to make \"Absorber's Scythe\"",
+      "cost": 2,
+      "tier": 4
+    },
+    {
+      "iconLink": "trap_1067_acarm067",
+      "itemName": "Bimodule Robotic Arm",
+      "effectDesc": "ATK <span class='blue'>+30%</span>/<span class='green'>+50%</span>, When dealing arts or physical damage, damage type turns into weakness damage.",
+      "cost": 3,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1109_acarm109",
+      "itemName": "Transmitter",
+      "effectDesc": "Destroys itself along with the Operator when equipped; then refreshes the Dispatch Center, offering two Operators of the same tier as the equipped Operator; one can be picked for free.\n<span class='text-yellow-500'>If there are Teammates present within the Team Simulation, a copy of the original Operator will be sent to the Teammate with the most corresponding Alliance members during the next Rest Phase</span>\n<span class='text-gray-500'>If multiple Teammates fulfill this condition, the copy will be sent to a random Teammate\nCannot be equipped by Custom Operators<span>",
+      "cost": 3,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1069_acarm069",
+      "itemName": "Mimic Matter",
+      "effectDesc": "Destroyed when equipped, and if you have at least two of this non-Elite Operator, obtain a third copy; otherwise obtain 1 random non-Elite Operator from the same Alliance",
+      "cost": 4,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1071_acarm071",
+      "itemName": "Doctor Hologram",
+      "effectDesc": "Equippable by any Operator; <span class='blue'>this is destroyed at the start of the next round, and the Operator is promoted</span>/<span class='green'>immediately promotes this Operator</span> to an Elite Operator",
+      "cost": 5,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1118_acarm118",
+      "itemName": "Pegasian Helm",
+      "effectDesc": "+50% HP. If \"Pegasian Lance\" is present, combine together to make \"Pegasian Glory\".",
+      "cost": 3,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1140_acarm140",
+      "itemName": "Electrified Victorian Hammer",
+      "effectDesc": "ATK <span class='blue'>30%</span>/<span class='green'>+50%</span>, Attacks have 5% chance to inflict 1 stack of Paralysis and ignores 30% DEF and RES when attacking enemies inflicted with Paralysis",
+      "cost": 2,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1141_acarm141",
+      "itemName": "Mercenary Card",
+      "effectDesc": "For every active Alliances, <span class='blue'>+6%</span>/<span class='green'>+12%</span> ATK and <span class='blue'>+6%</span>/<span class='green'>+12%</span> Max HP (up to 8 stacks)",
+      "cost": 2,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1142_acarm142",
+      "itemName": "HR Records",
+      "effectDesc": "Destroyed when equipped, immediately does a special refresh of Dispatch Center, Prioritizes showing operators from the first  activated alliance (Cannot exceed Dispatch Center level)",
+      "cost": 3,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1158_acarm158",
+      "itemName": "Bottle of Intense Reaction",
+      "effectDesc": "Equipped Operator deals <span class='blue'>+30%</span>/<span class='green'>+50%</span> damage to enemies under Elemental Burst",
+      "cost": 2,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1147_acarm147",
+      "itemName": "Forcefield of the Unwavering",
+      "effectDesc": "Block +2, For every unit blocked, self HP and DEF +20%. If \"Shield of the Unwavering\" is present, combine together to make \"Unwavering Shelter System\"",
+      "cost": 3,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1143_acarm143",
+      "itemName": "The Exiled's Gas",
+      "effectDesc": "When enemies in range suffer Negative Statuses, the Negative Statuses duration +100%. If \"The Exiled's Baton\" is present, combine together to make \"The Exiled's Anti-Riot Gear\".",
+      "cost": 3,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1139_acarm139",
+      "itemName": "Dice of Advantageous",
+      "effectDesc": "Destroyed when equipped, Pick 1 out of 3 Command to replace current Command",
+      "cost": 3,
+      "tier": 5
+    },
+    {
+      "iconLink": "trap_1117_acarm117",
+      "itemName": "Pegasian Lance",
+      "effectDesc": "ATK +50% If \"Pegasian Helm\" is present, combine together to make \"Pegasian Glory\"",
+      "cost": 5,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1070_acarm070",
+      "itemName": "HR File",
+      "effectDesc": "Destroyed when equipped and increases Deployment Limit to 9",
+      "cost": 4,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1073_acgarm073",
+      "itemName": "Damazti Isomorph",
+      "effectDesc": "Equipped Operator gains an extra Alliance (based on the other Equipment)\nDetails can be checked in Equipment's Talent tab during simulations (check the end of the page)",
+      "cost": 3,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1149_acarm149",
+      "itemName": "Kinetic Accelerator",
+      "effectDesc": "Every attack or heal, ASPD +2 (up to 60 stacks), If having \"One-armed Kinetic Crossbow\", will combine together to make \"Kinetic Bombarding Crossbow\"",
+      "cost": 3,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1153_acarm153",
+      "itemName": "Absorber's Heart",
+      "effectDesc": "ATK +30%, ASPD +30, lose 1% HP/s (will not drop below 1 HP from this effect). If \"Absorber's Beak\" is present, combine together to make \"Absorber's Scythe\"",
+      "cost": 3,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1155_acarm155",
+      "itemName": "Ultimate Victorian Hammer",
+      "effectDesc": "The equipped Operator gains effects of all Victorian Hammers on the field (excluding ATK buffs), and for every different Victoria Hammer effect, ATK is increased by an additional +20% per type",
+      "cost": 3,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1148_acarm148",
+      "itemName": "Unwavering Shelter System",
+      "effectDesc": "Immune to all negative statuses, Block +2 and for every enemy blocked, self Max HP and DEF increase by +20%. Upon activating skill, enemies surrounding the wearer (in a 3x3 radius) will be inflicted with Lure for 3 seconds",
+      "cost": 6,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1151_acarm151",
+      "itemName": "Kinetic Bombarding Crossbow",
+      "effectDesc": "When dealing damage, has 30% chance to increase damage to 130%; Each time this unit deals damage or heals, ASPD +2 (up to 60 stacks). When ASPD reaches stacks limit, the equipped Operator's attacks has a 30% chance of dealing an additional instance of 100% physical damage to a random enemy within range",
+      "cost": 6,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1154_acarm154",
+      "itemName": "Absorber's Scythe",
+      "effectDesc": "ATK +30%, ASPD +30, lose 1% HP/s (does not drop below 1 HP from this effect), every instance of damage restores HP equal to 5% of damage dealt. While skill is active, the aforementioned effects of is doubled and the equipped Operator cannot be healed.",
+      "cost": 6,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1145_acarm145",
+      "itemName": "The Exiled's Anti Riot Gear",
+      "effectDesc": "Negative Statuses duration of affected enemies within range increased by 100% and the equipped Operator deals 30% increased damage to affected by Negative Status. While skill is active, every time the equipped Operator inflicts the same type of Negative Status, has a 50% chance of transferring it onto a nearby enemy",
+      "cost": 6,
+      "tier": 6
+    },
+    {
+      "iconLink": "trap_1156_acarm156",
+      "itemName": "Pegasian Glory",
+      "effectDesc": "Max HP +60% and recovers HP equal to 8% of max HP every second. ATK +50%, when dealing damage, deals an additional instance of 30% ATK as True Damage.",
+      "cost": 6,
+      "tier": 6
+    }
+  ]
+}
