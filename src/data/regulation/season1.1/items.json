@@ -220,7 +220,7 @@
     {
       "iconLink": "trap_1129_acarm129",
       "itemName": "Periodic Bankbook",
-      "effectDesc": "Destroyed upon equipped, Obtain 0 funds (increases by 1 each round)",
+      "effectDesc": "Destroyed upon equipped, Obtain 1 Funds (increases by 1 each round)",
       "cost": 2,
       "tier": 3
     },

@@ -59,7 +59,7 @@
     {
       "bondId": "siracusaship",
       "name": "Siracusa",
-      "desc": "[Siracusa] Operators gain <span class='blue'>+(25 + 0.8 x stacks)</span> ASPD on deployment for <span class='blue'>(32 + 0.4 x stacks)</span> seconds\n&ltWith <span class='green'>6</span> different Siracusa Operators on the field&gt Each attack has a chance to randomly inflict one Negative Status on an enemy for a certain duration (affected by stacks); when an enemy has 2 or more Negative Status, they deal true damage to themselves and surrounding enemies once per second (affected by stacks).",
+      "desc": "[Siracusa] Operators gain <span class='blue'>+(25 + 0.8 × stacks)</span> ASPD on deployment for <span class='blue'>(32 + 0.4 × stacks)</span> seconds.\n&ltWith <span class='green'>6</span> different Siracusa Operators on the field&gt [Siracusa] Operators also gain Invisibility for the same amount of time; and have a <span class='blue'>3%</span> chance to deal <span class='blue'>(5000 + 50 × stacks)</span> True damage, and Fear the target for <span class='blue'>3</span> seconds when Invisible, or <span class='blue'>10</span> seconds after losing Invisibility",
       "activeCount": 3,
       "core": true
     },

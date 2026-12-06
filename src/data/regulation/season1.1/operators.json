@@ -10,7 +10,7 @@
     {
       "name": "Estelle",
       "attributeType": "Can stack",
-      "attribute": "&lt;In battle&gt; On skill activation, <span class='blue'>+1</span>/<span class='green'>+2</span> stack(s) to active [Sargon] Alliance (Can stack up to <span class='blue'>2</span>/<span class='green'>4</span> stacks per round)",
+      "attribute": "&lt;In battle&gt; On skill activation, <span class='blue'>+3</span>/<span class='green'>+6</span> stack(s) to active [Sargon] Alliance (Can stack up to <span class='blue'>3</span>/<span class='green'>6</span> stacks per round)",
       "tier": 1,
       "alliances": ["Sargon", "Solo"]
     },
@@ -31,7 +31,7 @@
     {
       "name": "Mousse",
       "attributeType": "Can stack",
-      "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+1</span>/<span class='green'>+2</span> stack(s) to active [Victoria] Alliance",
+      "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+3</span>/<span class='green'>+6</span> stack(s) to active [Victoria] Alliance",
       "tier": 1,
       "alliances": ["Victoria"]
     },
@@ -52,14 +52,14 @@
     {
       "name": "Indigo",
       "attributeType": "Can stack",
-      "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+2</span>/<span class='green'>+4</span> stacks to active [Iberia] Alliance",
+      "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+3</span>/<span class='green'>+6</span> stacks to active [Iberia] Alliance",
       "tier": 1,
       "alliances": ["Iberia"]
     },
     {
       "name": "Click",
       "attributeType": "Can stack",
-      "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+1</span>/<span class='green'>+2</span> stack(s) to active [Arcane] Alliance",
+      "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+1</span>/<span class='green'>+2</span> stack(s) to active [Arcane] and [Agile] Alliance",
       "tier": 1,
       "alliances": ["Arcane", "Agile"]
     },
@@ -80,7 +80,7 @@
     {
       "name": "Jackie",
       "attributeType": "Combat",
-      "attribute": "&lt;In battle&gt; Deal Weakness damage (changes damage type to either Physical or Arts depending on the target's DEF and RES)",
+      "attribute": "&lt;In battle&gt; ATK <span class='blue'>+25%</span>/<span class='green'>+50%</span>; Deal Weakness damage (changes damage type to either Physical or Arts depending on the target's DEF and RES)",
       "tier": 1,
       "alliances": ["Raid"]
     },
@@ -101,8 +101,7 @@
     {
       "name": "Chestnut",
       "attributeType": "One-time",
-      "attribute": "&lt;When obtained&gt; <span class='blue'>+2</span>/<span class='green'>+4</span> stacks to [Aggregation] Alliance",
-      "tier": 1,
+      "attribute": "&lt;When sold&gt; Obtain <span class='blue'>1</span>/<span class='green'>2</span> extra Funds next Rest Phase",
       "alliances": ["Aggregation"]
     },
     {
@@ -115,21 +114,21 @@
     {
       "name": "Meteorite",
       "attributeType": "Can stack",
-      "attribute": "&lt;In battle&gt; On skill activation, <span class='blue'>+1</span>/<span class='green'>+2</span> stack(s) to active [Swift] Alliance (Can stack up to <span class='blue'>2</span>/<span class='green'>4</span> stacks per round)",
+      "attribute": "&lt;In battle&gt; On skill activation, <span class='blue'>+1</span>/<span class='green'>+2</span> stack(s) to active [Swift] and [Agile] Alliances (Can stack up to <span class='blue'>2</span>/<span class='green'>4</span> stacks per round)",
       "tier": 1,
       "alliances": ["Swift", "Agile"]
     },
     {
       "name": "Lappland",
       "attributeType": "One-time",
-      "attribute": "&lt;When obtained&gt; <span class='blue'>+2</span>/<span class='green'>+4</span> stacks to [Siracusa] Alliance",
+      "attribute": "&lt;When obtained&gt; <span class='blue'>+3</span>/<span class='green'>+6</span> stacks to [Siracusa] Alliance",
       "tier": 1,
       "alliances": ["Siracusa", "Solo"]
     },
     {
       "name": "Earthspirit",
       "attributeType": "Can stack",
-      "attribute": "&lt;In battle&gt; Each defeated enemy in range grants <span class='blue'>+1</span>/<span class='green'>+2</span> stack(s) to active [Leithanien] Alliance (Can stack up to <span class='blue'>1</span>/<span class='green'>2</span> stack(s) per round)",
+      "attribute": "&lt;In battle&gt; Each defeated enemy in range grants <span class='blue'>+2</span>/<span class='green'>+4</span> stack(s) to active [Leithanien] Alliance (Can stack up to <span class='blue'>4</span>/<span class='green'>8</span> stack(s) per round)",
       "tier": 1,
       "alliances": ["Leithanien", "Solo"]
     },
@@ -143,7 +142,7 @@
     {
       "name": "Diamante",
       "attributeType": "Can stack",
-      "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+4</span>/<span class='green'>+8</span> stacks to active [Leithanien] and [Precision] Alliances",
+      "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+3</span>/<span class='green'>+6</span> stacks to active [Leithanien] and [Precision] Alliances",
       "tier": 2,
       "alliances": ["Leithanien", "Precision"]
     },
@@ -157,7 +156,7 @@
     {
       "name": "Bubble",
       "attributeType": "Can stack",
-      "attribute": "&lt;In battle&gt; On skill activation, <span class='blue'>+2</span>/<span class='green'>4</span> stacks to active [Sargon] and [Durable] Alliances (Can stack up to <span class='blue'>4</span>/<span class='green'>8</span> stacks per round)",
+      "attribute": "&lt;In battle&gt; On skill activation, <span class='blue'>+5</span>/<span class='green'>+10</span> stacks to active [Sargon] and [Durable] Alliances (Can stack up to <span class='blue'>5</span>/<span class='green'>10</span> stacks per round)",
       "tier": 2,
       "alliances": ["Sargon", "Durable"]
     },
@@ -206,7 +205,7 @@
     {
       "name": "Harold",
       "attributeType": "Combat",
-      "attribute": "&lt;In battle&gt; For every 5 stacks added to [Victoria] or [Kjerag] Alliance, this Operator gains <span class='blue'>+1%</span>/<span class='green'>+2%</span> ATK",
+      "attribute": "&lt;When obtained&gt; <span class='blue'>+4</span>/<span class='green'>+8</span> stacks to own Alliances\n&lt;In battle&gt; For every 5 stacks added to [Victoria] or [Kjerag] Alliance, this Operator gains <span class='blue'>+1%</span>/<span class='green'>+2%</span> ATK",
       "tier": 2,
       "alliances": ["Victoria", "Kjerag"]
     },
@@ -234,7 +233,7 @@
     {
       "name": "Greyy the Lightningbearer",
       "attributeType": "Prep",
-      "attribute": "&lt;When obtained&gt; Obtain <span class='blue'>1</span>/<span class='green'>2</span> 'Precision Scope'",
+      "attribute": "&lt;When obtained&gt; Obtain a 'Agile Turbine Gloves', 'Precision Scope' or 'Identification Device' <span class='green'>; repeats once</span>",
       "tier": 2,
       "alliances": ["Precision", "Agile"]
     },
@@ -248,7 +247,7 @@
     {
       "name": "Utage",
       "attributeType": "One-time",
-      "attribute": "&lt;When obtained&gt; <span class='blue'>+4</span>/<span class='green'>+8</span> stacks to [Resilient] Alliance",
+      "attribute": "&lt;When Rest Phase ends&gt; Gain <span class='blue'>+1</span>/<span class='green'>+2</span> Fund(s) when sold (up to <span class='blue'>3</span>/<span class='green'>6</span>)",
       "tier": 2,
       "alliances": ["Resilient"]
     },
@@ -278,12 +277,12 @@
       "attributeType": "Prep",
       "attribute": "Costs 1 Fund to purchase",
       "tier": 2,
-      "alliances": ["Ursus"]
+      "alliances": ["Ursus", "Arcane"]
     },
     {
       "name": "Sideroca",
-      "attributeType": "Can stack",
-      "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+3</span>/<span class='green'>+6</span> stacks to active [Raid] Alliance",
+      "attributeType": "Prep",
+      "attribute": "Gain <span class='blue'>2</span>/<span class='green'>4</span> Funds when sold",
       "tier": 2,
       "alliances": ["Raid"]
     },
@@ -292,7 +291,7 @@
       "attributeType": "Can stack",
       "attribute": "&lt;When Rest Phase ends&gt; <span class='blue'>+2</span>/<span class='green'>+4</span> stacks to the most stacked active Alliance; takes effect even if the Operator is on Bench",
       "tier": 2,
-      "alliances": ["Aid"]
+      "alliances": ["Aid", "Marvel"]
     },
     {
       "name": "Andreana",
@@ -332,7 +331,7 @@
     {
       "name": "Highmore",
       "attributeType": "Prep",
-      "attribute": "&lt;When Rest Phase ends&gt; Gain <span class='blue'>+1</span>/<span class='green'>+2</span> Fund(s) when sold (up to 8)",
+      "attribute": "&lt;When Rest Phase ends&gt; Gain <span class='blue'>+1</span>/<span class='green'>+2</span> Fund(s) when sold (up to <span class='blue'>4</span>/<span class='green'>8</span>)",
       "tier": 3,
       "alliances": ["Iberia", "Agile"]
     },
@@ -696,14 +695,14 @@
     {
       "name": "Irene",
       "attributeType": "Combat",
-      "attribute": "&lt;In battle&gt; For every <span class='blue'>2</span>/<span class='green'>1</span> stacks added to [Siracusa] and [Raid] Alliances, this Operator gains",
+      "attribute": "&lt;In battle&gt; For every <span class='blue'>2</span>/<span class='green'>1</span> stacks added to [Iberia] Alliances, this Operator gains <span class='blue'>+1%</span>/<span class='green'>+2%</span> ATK",
       "tier": 5,
       "alliances": ["Iberia", "Solo"]
     },
     {
       "name": "Thorns",
       "attributeType": "Can stack",
-      "attribute": "&lt;When Rest Phase ends&gt; Gain active Alliance(s) stacks of total selling price/2x total selling price of all Operators on field (Can stack up to <span class='blue'>12</span>/<span class='green'>24</span> stacks per round)",
+      "attribute": "&lt;When Rest Phase ends&gt; Gain active Alliance(s) stacks of total selling price/2x total selling price of all Operators on field (Can stack up to <span class='blue'>16</span>/<span class='green'>32</span> stacks per round)",
       "tier": 5,
       "alliances": ["Iberia", "Arcane"]
     },
@@ -948,7 +947,7 @@
     {
       "name": "Degenbrecher",
       "attributeType": "Combat",
-      "attribute": "&ltWhen obtained&gt <span class='blue'>+8</span>/<span class='green'>+16</span> stacks to own Alliance(s) &ltIn battle&gt On deployment, <span class='blue'>+8</span>/<span class='green'>+16</span> stacks to own active Alliance(s) (Can stack up to <span class='blue'>+14</span>/<span class='green'>+48</span> stacks per round)",
+      "attribute": "&ltWhen obtained&gt <span class='blue'>+8</span>/<span class='green'>+16</span> stacks to own Alliance(s) &ltIn battle&gt On deployment, <span class='blue'>+8</span>/<span class='green'>+16</span> stacks to own active Alliance(s) (Can stack up to <span class='blue'>+24</span>/<span class='green'>+48</span> stacks per round)",
       "tier": 6,
       "alliances": ["Kazimierz", "Kjerag", "Leithanien"]
     },

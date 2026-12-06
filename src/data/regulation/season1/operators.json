@@ -325,7 +325,7 @@
     {
       "name": "Highmore",
       "attributeType": "Prep",
-      "attribute": "&lt;When Rest Phase ends&gt; Gain <span class='blue'>+1</span>/<span class='green'>+2</span> Fund(s) when sold (up to 8)",
+      "attribute": "&lt;When Rest Phase ends&gt; Gain <span class='blue'>+1</span>/<span class='green'>+2</span> Fund(s) when sold (up to <span class='blue'>4</span>/<span class='green'>8</span>)",
       "tier": 3,
       "alliances": ["Iberia", "Resilient"]
     },
@@ -885,7 +885,7 @@
     {
       "name": "Lappland the Decadenza",
       "attributeType": "Can stack",
-      "attribute": "<span class='blue'>&ltIn battle&gt +2 stacks to active [Siracusa] Alliance when an enemy is defeated</span>/<span class='green'>&ltAt the start of battle&gt Grants '+2 stacks to active [Siracusa] Alliance when this Operator defeats an enemy' to all [Siracusa] Alliance Operators</span>",
+      "attribute": "<span class='blue'>&ltIn battle&gt +2 stacks to active [Siracusa] Alliance when an enemy is defeated</span>/<span class='green'>&ltAt the start of battle&gt Grants '+2 stacks to active [Siracusa] Alliance when this Operator defeats an enemy' to all [Siracusa] Alliance Operators</span> (Can stack up to <span class='blue'>20</span>/<span class='green'>40</span> stacks per round)",
       "tier": 6,
       "alliances": ["Siracusa"]
     },
